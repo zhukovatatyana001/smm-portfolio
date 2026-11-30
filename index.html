@@ -474,13 +474,8 @@ a{color:inherit}
 /* места под материалы и подсказки */
 .ph{position:relative;background:linear-gradient(160deg,rgba(255,251,245,.6),rgba(218,202,183,.55));border-radius:14px;display:flex;align-items:flex-end;overflow:hidden}
 .hint{display:none;font-size:12.5px;line-height:1.4;color:#7A5A22;background:rgba(255,246,226,.95);border:1px dashed var(--gold-deep);border-radius:10px;padding:8px 12px;margin-top:12px}
-.ph .hint{margin:10px;position:relative;z-index:3}
-.todo{display:none !important}
-body.hints .hint{display:block}
-body.hints .todo{display:grid !important}
-body.hints .draft{outline:1.5px dashed var(--gold-deep);outline-offset:4px;border-radius:4px}
-.hints-btn{position:fixed;left:16px;bottom:16px;z-index:70;font:600 12px var(--sans);opacity:.85;border:1px solid var(--gold);background:rgba(13,20,35,.86);color:var(--on-navy);border-radius:999px;padding:10px 18px;cursor:pointer;backdrop-filter:blur(10px)}
-.hints-btn[aria-pressed="true"]{background:var(--gold);color:#1E1A12}
+
+
 
 /* движение */
 .js .rv{opacity:0;transform:translateY(26px);filter:blur(8px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1),filter 1s;transition-delay:calc(var(--d,0)*110ms)}
@@ -631,8 +626,7 @@ body.hints .draft{outline:1.5px dashed var(--gold-deep);outline-offset:4px;borde
     <div class="arch rv"><img src="assets/about.jpg" alt="Блокнот, ручка и свеча на мраморном столе" loading="lazy"></div>
     <div>
       <h2 class="h2 rv">Обо мне</h2>
-      <p class="txt rv draft" style="--d:1">Я SMM-специалист и маркетолог. В онлайн-маркетинге с 2012 года: за это время научила больше тысячи человек продвигать себя через собственную экспертность. По первому образованию я юрист и политолог, и привычка опираться на анализ и цифры осталась со мной в каждом проекте. Сейчас веду соцсети экспертов: стратегия, Reels под ключ, нарезка эфиров, визуал и тексты, а ещё делаю сайты и встраиваю нейросети в работу, чтобы контент выходил быстро и без потери качества. Живу в Германии, работаю онлайн.</p>
-      <p class="hint">Черновик из твоих фактов (2012, тысяча обученных, юрист и политолог). Поправь своими словами. Фото слева временное, из макета; поставим твоё.</p>
+      <p class="txt rv" style="--d:1">Я SMM-специалист и маркетолог. В онлайн-маркетинге с 2012 года: за это время научила больше тысячи человек продвигать себя через собственную экспертность. По первому образованию я юрист и политолог, и привычка опираться на анализ и цифры осталась со мной в каждом проекте. Сейчас веду соцсети экспертов: стратегия, Reels под ключ, нарезка эфиров, визуал и тексты, а ещё делаю сайты и встраиваю нейросети в работу, чтобы контент выходил быстро и без потери качества. Живу в Германии, работаю онлайн.</p>
       <div class="stats rv" style="--d:2">
         <div><b>с 2012</b><span>в онлайн-<br>маркетинге</span></div>
         <div><b>1,3+ млн</b><span>просмотров у клиента<br>за 90 дней</span></div>
@@ -694,7 +688,7 @@ body.hints .draft{outline:1.5px dashed var(--gold-deep);outline-offset:4px;borde
         <li class="rv" style="--d:6"><span class="yr">2008</span><div><h3>Политический маркетинг и управление</h3><p>Магистратура, МАУП</p></div></li>
         <li class="rv" style="--d:7"><span class="yr">2004</span><div><h3>Юриспруденция</h3><p>Высшее образование, МАУП</p></div></li>
       </ol>
-      <figure class="diploma rv" style="--d:2"><div class="ph dip"><span class="dip-t"><i>Диплом</i><b>SMM-специалист</b><small>появится после защиты</small></span><p class="hint">Сюда: скан диплома курса и сертификаты</p></div><p>Диплом курса SMM, 2026</p></figure>
+      <figure class="diploma rv" style="--d:2"><div class="ph dip"><span class="dip-t"><i>Диплом</i><b>SMM-специалист</b><small>появится после защиты</small></span></div><p>Диплом курса SMM, 2026</p></figure>
     </div>
       </div>
 </section>
@@ -735,7 +729,6 @@ body.hints .draft{outline:1.5px dashed var(--gold-deep);outline-offset:4px;borde
         <li class="own">Монтаж в CapCut</li><li class="own">Нарезка эфиров</li><li class="own">Визуал и видео нейросетями</li><li class="own">ИИ-ассистенты под задачи</li><li class="own">Прогревы и запуски</li><li class="own">Сайты на WordPress и WooCommerce</li><li class="own">Интерактивные тесты</li><li class="own">Чат-боты и кодовые слова</li><li class="own">Лид-магниты и гайды</li><li class="own">Работа с мышлением и ограничениями</li>
       </ul>
     </div>
-    <p class="hint">Золотистые — твои собственные навыки сверх программы курса (задание просит их добавить). Проверь список.</p>
   </div>
 </section>
 
@@ -768,7 +761,6 @@ body.hints .draft{outline:1.5px dashed var(--gold-deep);outline-offset:4px;borde
         <div class="rv" style="--d:4"><b data-count="13" data-suf=" роликов">13 роликов</b><span>набрали больше 40 тыс. просмотров</span></div>
         <div class="rv" style="--d:5"><b data-count="87">87</b><span>публикаций за 7 недель</span></div>
       </div>
-      <p class="hint">Цифры из контент-плана: 1 041 453 просмотра по 87 публикациям с 3.09 по 21.10. Дальше просмотры в таблицу не вписаны: пришли итог из статистики Instagram на сегодня, обновлю.</p>
     </div>
     <div class="pic"><img src="assets/cases/c1-side.jpg" alt="" loading="lazy"></div>
   </div>
@@ -917,7 +909,6 @@ body.hints .draft{outline:1.5px dashed var(--gold-deep);outline-offset:4px;borde
     <div class="docs rv">
       <a class="doc" href="https://docs.google.com/spreadsheets/d/1FCvmISpLlra9uMlWR__AYBCXhmgNNxnRGkMQLhV5dms/edit" target="_blank" rel="noopener"><svg class="ic"><use href="#i-sheet"/></svg><span><b>Рабочий контент-план проекта</b><small>Сентябрь и октябрь: ролики, описания, статистика · Google Таблицы</small></span><svg class="arr"><use href="#i-arr"/></svg></a>
     </div>
-    <p class="hint">Цифры посчитаны по твоей таблице (3.09–21.10). Таблица открыта по ссылке, в ней лежат ссылки на видео на Диске: проверь, что тебя это устраивает.</p>
   </div>
 </section>
 
@@ -958,7 +949,6 @@ body.hints .draft{outline:1.5px dashed var(--gold-deep);outline-offset:4px;borde
       <button class="c-btn next" type="button" aria-label="Следующая сторис" data-dir="1"><svg><use href="#i-arr"/></svg></button>
       <span class="c-bar"><i></i></span>
     </div>
-    <p class="hint">Тексты твои, фото Ани из папки «Материалы Ани», обложка — настоящий гайд. Правки от 28.11 внесены: 1 и 2 поменяла местами, лотос на «диван», для опроса фото на пирсе, тексты 8 и 12 опущены. Нажми на сторис, она откроется крупно.</p>
   </div>
 </section>
 
@@ -987,7 +977,6 @@ body.hints .draft{outline:1.5px dashed var(--gold-deep);outline-offset:4px;borde
       <button class="c-btn next" type="button" aria-label="Следующий слайд" data-dir="1"><svg><use href="#i-arr"/></svg></button>
       <span class="c-bar"><i></i></span>
     </div>
-    <p class="hint">Настоящая карусель из папки «КОНТЕНТ-ПЛАН / НОЯБРЬ 2026 / 16.11-22.11», собрана 19.11. Нажми на слайд, он откроется крупно.</p>
     <p class="part rv vc-t">Видео-карусель отзывов</p>
     <p class="c-meta rv"><span><b>7 слайдов</b> обложка и шесть голосов участников</span><span><b>Приём</b> в кадре эксперт делает волну, звучит голос участницы</span><span><b>Призыв</b> ВОЛНА</span></p>
     <div class="carousel rv" tabindex="0" aria-label="Видео-карусель, листается вбок">
@@ -1005,7 +994,6 @@ body.hints .draft{outline:1.5px dashed var(--gold-deep);outline-offset:4px;borde
       <button class="c-btn next" type="button" aria-label="Следующий слайд" data-dir="1"><svg><use href="#i-arr"/></svg></button>
       <span class="c-bar"><i></i></span>
     </div>
-    <p class="hint">«Вау-эффект от Happy Wave: что меняется, когда делаешь волну» — последняя видео-карусель, 25.11. Выбрала её из-за конкретных результатов в каждом голосе и единого кадра: везде Аня делает волну у воды.</p>
   </div>
 </section>
 
@@ -1023,7 +1011,6 @@ body.hints .draft{outline:1.5px dashed var(--gold-deep);outline-offset:4px;borde
         <article class="card rv" style="--d:2"><h3>Правила кадра</h3><p>Ролик начинается с эксперта в кадре. Заголовок стоит ниже зоны, которую обрезает сетка профиля, субтитры не закрывают лицо.</p></article>
       </div>
     </div>
-    <p class="hint">Макет собран из твоих скриншотов 28.11 в режиме зрителя: панель, «Редактировать» и «Поделиться» убраны, кнопки как у подписчика. Просмотры на плитках оставила, их видит только владелец. Нажми на экран, он откроется крупно.</p>
   </div>
 </section>
 
@@ -1069,7 +1056,6 @@ body.hints .draft{outline:1.5px dashed var(--gold-deep);outline-offset:4px;borde
       <button class="c-btn next" type="button" aria-label="Следующий ролик" data-dir="1"><svg><use href="#i-arr"/></svg></button>
       <span class="c-bar"><i></i></span>
     </div>
-    <p class="hint">Просмотры взяты из контент-плана, скриншотов профиля и пробных Reels от 28.11 и твоих цифр.</p>
   </div>
 </section>
 
@@ -1153,7 +1139,7 @@ body.hints .draft{outline:1.5px dashed var(--gold-deep);outline-offset:4px;borde
   <div class="bar2"><a class="ext" href="#" target="_blank" rel="noopener">Открыть на Google Диске</a><button class="x" type="button">Закрыть</button></div>
 </dialog>
 
-<button class="hints-btn" id="hints" type="button" aria-pressed="false">Подсказки</button>
+
 
 <script>
 (function(){
@@ -1164,8 +1150,6 @@ body.hints .draft{outline:1.5px dashed var(--gold-deep);outline-offset:4px;borde
   var nav=document.getElementById('nav'),burger=nav.querySelector('.burger');
   burger.addEventListener('click',function(){var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',String(o))});
   nav.querySelectorAll('ul a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');burger.setAttribute('aria-expanded','false')})});
-  var hb=document.getElementById('hints');
-  hb.addEventListener('click',function(){var on=document.body.classList.toggle('hints');hb.setAttribute('aria-pressed',String(on));hb.textContent=on?'Подсказки: вкл':'Подсказки'});
   var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
   var count=function(b){var n=+b.dataset.count,dec=+(b.dataset.dec||0),s=b.dataset.suf||'',t0=performance.now();
     var tick=function(t){var k=Math.min(1,(t-t0)/1500);b.textContent=(n*(1-Math.pow(1-k,3))).toFixed(dec).replace('.',',')+s;if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)};
