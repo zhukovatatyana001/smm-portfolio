@@ -589,6 +589,13 @@ a{color:inherit}
 .dips .dip-t b{font-size:14.5px}
 .dips .dip-t small{font-size:11.5px}
 .dips .diploma > p{margin:10px 4px 2px;font-size:12.5px;line-height:1.45}
+.pack.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.7fr) minmax(0,.55fr);gap:20px 44px;align-items:start;margin-top:16px}
+.pack.wide ul{margin:6px 0 0;grid-template-columns:1fr 1fr;gap:12px 28px}
+.pack.wide .w-foot{display:flex;flex-direction:column;align-self:stretch}
+.pack.wide .price{margin-top:0;border-top:0;padding-top:0}
+.pack.wide .price small{display:block;margin-top:6px}
+@media (max-width:1100px){.pack.wide{grid-template-columns:1fr;gap:6px}.pack.wide ul{margin:18px 0 22px}.pack.wide .price{border-top:1px solid rgba(174,138,79,.4);padding-top:18px}}
+@media (max-width:700px){.pack.wide ul{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -689,8 +696,11 @@ a{color:inherit}
         <ul><li>Анализ аудитории и конкурентов, стратегия</li><li>Контент-план на месяц</li><li>20 Reels под ключ и 4 карусели</li><li>Визуал нейросетями и фотосессия под стиль бренда</li><li>Созвон раз в неделю: статистика, работа, корректировка стратегии</li></ul>
         <p class="price">от 550 € <small>в месяц</small></p><a class="pill" style="color:var(--gold)" href="https://t.me/Tatyana0001" target="_blank" rel="noopener">Обсудить </a></article>
       <article class="pack rv" style="--d:2"><h3 class="h3">Под ключ</h3><p class="for">Полное ведение и рост личного бренда</p>
-        <ul><li>Всё из «Ведения»</li><li>Нарезка эфиров в серии роликов</li><li>Ведение YouTube и Shorts</li><li>Маркетинговая стратегия</li><li>Воронка продаж</li><li>Прогрев и сторис под запуск продукта</li><li>Лид-магниты и цепочка кодовых слов</li><li>Лендинги и полная упаковка профиля</li></ul>
+        <ul><li>Всё из «Ведения»</li><li>Проработки: ограничения, предназначение, денежные сценарии и страх видимости</li><li>Нарезка эфиров в серии роликов</li><li>Ведение YouTube и Shorts</li><li>Маркетинговая стратегия</li><li>Воронка продаж</li><li>Прогрев и сторис под запуск продукта</li><li>Лид-магниты и цепочка кодовых слов</li><li>Лендинги и полная упаковка профиля</li></ul>
         <p class="price">от 1 000 € <small>в месяц</small></p><a class="pill" href="https://t.me/Tatyana0001" target="_blank" rel="noopener">Обсудить </a></article>
+      <article class="pack wide rv" style="--d:3"><div class="w-head"><h3 class="h3">Коучинг и консалтинг</h3><p class="for">Для экспертов, которые ведут блог сами и хотят опору: стратегию, продукт и внутреннюю готовность продавать</p></div>
+        <ul><li>Диагностика: позиционирование, продукт, профиль и путь клиента</li><li>Стратегия продвижения и контент-план, которые вы ведёте сами</li><li>Упаковка продукта, цена и воронка продаж</li><li>Продающие разговоры с клиентами</li><li>Проработки: ограничения, предназначение, денежные сценарии и страх видимости</li><li>Созвоны раз в неделю и разбор контента по статистике</li></ul>
+        <div class="w-foot"><p class="price">Индивидуально <small>сессия или сопровождение на месяц</small></p><a class="pill" href="https://t.me/Tatyana0001" target="_blank" rel="noopener">Обсудить </a></div></article>
     </div>
     <p class="part rv extras-t">Отдельные услуги</p>
     <div class="extras rv">
@@ -709,14 +719,14 @@ a{color:inherit}
       <ol>
         <li class="rv"><span class="yr">2026</span><div><h3>SMM-специалист</h3><p>Курс Анастасии Шеремет, диплом после защиты выпускной работы</p></div></li>
         <li class="rv" style="--d:1"><span class="yr">2026</span><div><h3>Нейросети в бизнесе и контенте</h3><p>Годовой AI-клуб Андрея Чепика</p></div></li>
-        <li class="rv" style="--d:2"><span class="yr">2026</span><div><h3>Бренд-маркетинг</h3><p>Brand Marketing Academy Марины Баришполец. Прохожу сейчас, диплом после защиты</p></div></li>
+        <li class="rv" style="--d:2"><span class="yr">2026</span><div><h3>Бренд-маркетинг</h3><p>Brand Marketing Academy Марины Баришполец. Курс начинается 1 декабря 2026, диплом после окончания и защиты</p></div></li>
         <li class="rv" style="--d:3"><span class="yr">2026</span><div><h3>Маркетинг</h3><p>Большой курс маркетинга Анастасии Шеремет. Прохожу сейчас, диплом после защиты</p></div></li>
         <li class="rv" style="--d:4"><span class="yr">2026</span><div><h3>Короткий путь к клиентам</h3><p>Курс Сергея Шевченко. Прохожу сейчас</p></div></li>
         <li class="rv" style="--d:5"><span class="yr">2012</span><div><h3>Онлайн-маркетинг на практике</h3><p>Свои продукты и запуски, обучение продвижению через личную экспертность</p></div></li>
         <li class="rv" style="--d:6"><span class="yr">2008</span><div><h3>Политический маркетинг и управление</h3><p>Магистратура, МАУП</p></div></li>
         <li class="rv" style="--d:7"><span class="yr">2004</span><div><h3>Юриспруденция</h3><p>Высшее образование, МАУП</p></div></li>
       </ol>
-      <div class="dips"><figure class="diploma rv" style="--d:1"><div class="ph dip"><span class="dip-t"><i>Диплом</i><b>Большой курс по SMM</b><small>квалификация SMM-специалиста · появится после защиты</small></span></div><p>Диплом «Большой курс по SMM» Анастасии Шеремет с квалификацией SMM-специалиста, 2026. Появится после защиты выпускной работы</p></figure><figure class="diploma rv" style="--d:2"><div class="ph dip"><span class="dip-t"><i>Диплом</i><b>Большой курс маркетинга</b><small>появится после окончания курса и защиты</small></span></div><p>Большой курс маркетинга Анастасии Шеремет. Прохожу сейчас, диплом появится после окончания курса и защиты</p></figure><figure class="diploma rv" style="--d:3"><div class="ph dip"><span class="dip-t"><i>Диплом</i><b>Бренд-маркетинг</b><small>появится после окончания курса и защиты</small></span></div><p>Brand Marketing Academy Марины Баришполец. Прохожу сейчас, диплом появится после окончания курса и защиты</p></figure></div>
+      <div class="dips"><figure class="diploma rv" style="--d:1"><div class="ph dip"><span class="dip-t"><i>Диплом</i><b>Большой курс по SMM</b><small>квалификация SMM-специалиста · появится после защиты</small></span></div><p>Диплом «Большой курс по SMM» Анастасии Шеремет с квалификацией SMM-специалиста, 2026. Появится после защиты выпускной работы</p></figure><figure class="diploma rv" style="--d:2"><div class="ph dip"><span class="dip-t"><i>Диплом</i><b>Большой курс маркетинга</b><small>появится после окончания курса и защиты</small></span></div><p>Большой курс маркетинга Анастасии Шеремет. Прохожу сейчас, диплом появится после окончания курса и защиты</p></figure><figure class="diploma rv" style="--d:3"><div class="ph dip"><span class="dip-t"><i>Диплом</i><b>Бренд-маркетинг</b><small>появится после окончания курса и защиты</small></span></div><p>Brand Marketing Academy Марины Баришполец. Курс начинается 1 декабря 2026, диплом появится после окончания и защиты</p></figure></div>
     </div>
     <div class="certs">
       <p class="part rv certs-t">Часть сертификатов других курсов</p>
